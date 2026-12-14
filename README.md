@@ -17,7 +17,7 @@ Full-Stack Web Developer •Gen AI • RAG • Problem Solver • Competitive Pr
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/manas-verma-9149b0323/" target="_blank">
+  <a href="[https://www.linkedin.com/in/manas-verma-9149b0323/](https://www.linkedin.com/in/shivam-prajapati-728989248/)" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
   <a href="mailto:shivamprajapati0098@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="30" />
