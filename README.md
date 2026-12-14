@@ -7,7 +7,7 @@ Full-Stack Web Developer •Gen AI • RAG • Problem Solver • Competitive Pr
 </h3>
 
 <div align="center">
-  <img src="./Assest/header.png" width="100%" style="border-radius: 10px;" alt="Header Banner" />
+  <img src="./Assest/header.jpg" width="100%" style="border-radius: 10px;" alt="Header Banner" />
 </div>
 
 <h3>
